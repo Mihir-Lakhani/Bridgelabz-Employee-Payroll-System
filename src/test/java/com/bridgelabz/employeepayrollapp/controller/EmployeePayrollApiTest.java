@@ -1,4 +1,8 @@
-package com.bridgelabz.employeepayrollapp;
+/*
+ * Checks the employee behavior in this part of the app.
+ * The test uses a small example and checks the result.
+ */
+package com.bridgelabz.employeepayrollapp.controller;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -17,6 +21,7 @@ class EmployeePayrollApiTest {
     @Autowired MockMvc mvc;
     @Autowired ObjectMapper json;
 
+    // Check this case with the expected input and output.
     @Test
     void crudAndMissingId() throws Exception {
         String body = mvc.perform(post("/employeepayrollservice/create")

@@ -1,5 +1,10 @@
+/*
+ * Stores one employee and its ID.
+ * The service returns this data to the controller.
+ */
 package com.bridgelabz.employeepayrollapp.model;
 
+// Keep the employee logic for this part of the app together.
 public class EmployeePayroll {
     private long id;
     private String name;

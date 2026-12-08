@@ -1,3 +1,7 @@
+/*
+ * Returns readable errors for invalid employee requests.
+ * Missing records return 404 and invalid data returns 400.
+ */
 package com.bridgelabz.employeepayrollapp.exception;
 
 import java.util.Map;
@@ -7,6 +11,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
+// Keep the employee logic for this part of the app together.
 public class PayrollExceptionHandler {
     @ExceptionHandler(EmployeeNotFoundException.class)
     public ResponseEntity<Map<String, String>> notFound(EmployeeNotFoundException error) {
